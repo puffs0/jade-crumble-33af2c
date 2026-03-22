@@ -1,0 +1,212 @@
+{
+  "0952a88ed61754bfb1d62a83a33e384c": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.1,
+    "confidence": 0.95,
+    "reasoning": "The visual cues are explicitly neutral, and the audio intensity is extremely low (0.11) with no speech content, indicating a lack of emotional expression or physiological arousal."
+  },
+  "6049f9dfe611e92764ff5bf0b9cf840d": {
+    "emotion": "neutral",
+    "valence": 0.1,
+    "arousal": 0.45,
+    "confidence": 0.85,
+    "reasoning": "The visual cues are explicitly neutral. The speech content '交接得够快的呀' (The handover was fast enough) is an observational remark. While the repetition and the particle '呀' might suggest a hint of mild surprise or irony, the moderate audio intensity and pitch, combined with the neutral facial expression, point towards a calm, neutral emotional state."
+  },
+  "8d470340b065d1c219529c079202b257": {
+    "emotion": "joy",
+    "valence": 0.5,
+    "arousal": 0.6,
+    "confidence": 0.85,
+    "reasoning": "The speech content consists of warm, welcoming phrases ('Long time no see', 'Welcome') which are inherently positive. While the visual cues are neutral, the high audio intensity (0.74) suggests an energetic and friendly delivery, characteristic of a polite and joyful greeting."
+  },
+  "21abc2423974ddfdffb2b953450e3a02": {
+    "emotion": "joy",
+    "valence": 0.4,
+    "arousal": 0.55,
+    "confidence": 0.85,
+    "reasoning": "The speech content consists of friendly greetings ('Long time no see', 'Welcome') and a lighthearted remark about a quick handover. While the visual expression is neutral, the relatively high audio intensity (0.73) and the social, welcoming nature of the dialogue suggest a positive and engaged state, typical of mild joy or pleasant social interaction."
+  },
+  "f580fe2ebd7b131d96d42e795b6d57fa": {
+    "emotion": "neutral",
+    "valence": -0.1,
+    "arousal": 0.35,
+    "confidence": 0.85,
+    "reasoning": "The visual cues are explicitly neutral, and the audio features (low intensity and pitch) support a calm, non-expressive state. While the speech content involves a repetitive question about a physical altercation ('Where did the fight happen?'), the lack of high arousal or negative facial expressions suggests a focused, investigative inquiry rather than an emotional outburst."
+  },
+  "b9ab25aa7cccf1b2be3ae05e54ca16aa": {
+    "emotion": "neutral",
+    "valence": 0.1,
+    "arousal": 0.2,
+    "confidence": 0.9,
+    "reasoning": "The visual cues are neutral, and the audio features (low intensity and low pitch) indicate a calm state. The speech content 'don't worry' is reassuring, which leans slightly positive in valence but lacks the high arousal or distinct facial markers associated with joy or other intense emotions."
+  },
+  "0f55d2338e311e8ae7aa2995485765a2": {
+    "emotion": "neutral",
+    "valence": 0.3,
+    "arousal": 0.4,
+    "confidence": 0.9,
+    "reasoning": "The visual cues are neutral and the audio features (moderate intensity and low pitch) indicate a calm and steady delivery. While the speech content is reassuring and contains positive promises ('rest assured', 'perfect result'), the lack of high intensity or expressive facial cues suggests a composed, neutral emotional state focused on sincerity and commitment."
+  },
+  "085631564ad8e05a64a672f07ef13e95": {
+    "emotion": "anger",
+    "valence": -0.4,
+    "arousal": 0.65,
+    "confidence": 0.85,
+    "reasoning": "The speech content shows a shift from a promise to a repetitive, demanding question ('I'm asking you! I'm asking you!'), which indicates impatience or frustration. While the visual cue is neutral, the moderate audio intensity and the aggressive nature of the verbal repetition suggest an underlying state of anger or agitation."
+  },
+  "86cba2d52670f7c472aa941840834c71": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.0,
+    "confidence": 0.95,
+    "reasoning": "The visual cues are explicitly described as neutral, and the lack of audio intensity and speech content confirms a state of inactivity or lack of emotional expression."
+  },
+  "d9fc707d97c43c111df5dd353e1c3be9": {
+    "emotion": "neutral",
+    "valence": -0.1,
+    "arousal": 0.4,
+    "confidence": 0.85,
+    "reasoning": "The visual cues are explicitly neutral and the audio intensity is moderate. While the speech content involves a serious inquiry about a physical altercation ('Where did the fight happen?'), the repetition suggests a focused or investigative tone rather than an emotional one. The low pitch and moderate intensity support a calm, matter-of-fact delivery."
+  },
+  "5a21818e0c46bfd8203db378d3e42381": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.27,
+    "confidence": 0.92,
+    "reasoning": "Visual cues are explicitly neutral, audio intensity is low at 0.27 indicating minimal emotional activation, the speech content lacks overt emotional inflection, and all provided cues align to a neutral emotional state with neutral valence and low arousal matching the measured audio intensity."
+  },
+  "6b66f09c31e2943072b04ac868be30b3": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.39,
+    "confidence": 0.85,
+    "reasoning": "The provided visual cues are explicitly marked as neutral. The audio has a moderate intensity of 0.39 and pitch of 320.60, with no overtly extreme emotional tone. The repeated Chinese speech '都不要 放倒 放倒 放倒' conveys a simple command without strong positive or negative affect, so the dominant emotion is neutral. Valence is near 0 as there is no distinct positive or negative emotional valence, and arousal aligns with the measured audio intensity."
+  },
+  "026fc71842f06b630f66571317e24723": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.66,
+    "confidence": 0.82,
+    "reasoning": "Visual cues are explicitly neutral. The audio features show moderate intensity (0.66) and elevated pitch, with repeated speech of '放倒' which appears to be an insistent neutral command, but no overt emotional facial expressions are present. The dominant emotion remains neutral, with arousal aligned to the moderate audio intensity."
+  },
+  "d2d9f25557ed18c03e8531126470dbc4": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.1,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are explicitly marked as neutral (2), audio intensity is very low at 0.09 indicating a calm, low-arousal tone, speech content attempts to soothe someone crying by repeatedly questioning what is worth crying about, paired with moderate pitch (235.58) with no signs of heightened emotional arousal, all provided data aligns strongly with a neutral dominant emotion."
+  },
+  "254c95eca59f7be7d6c32170af7e75e7": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.51,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are explicitly labeled as neutral, the audio intensity is moderate at 0.51 without extreme emotional peaks, and the conversational Chinese speech content lacks overt positive or negative emotional inflection. Valence is 0.0 as there is no distinct positive or negative emotional tone, and arousal aligns with the moderate audio intensity measured."
+  },
+  "006935db14853acaf4ba23678719895e": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.4,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are confirmed as neutral, audio intensity is moderate at 0.39 with pitch 285.34 within typical upper female speech range. The speech content is a repeated request to lay down followed by telling someone not to cry, but the speaker's facial expression remains neutral, making neutral the dominant emotion. Valence is near 0 as no overt positive or negative emotional expression is present from the speaker, arousal aligns with the moderate audio intensity, and confidence is high due to clear visual and consistent contextual cues."
+  },
+  "5dd9da2a90f21b0c6199fb270cc21bb4": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.28,
+    "confidence": 0.95,
+    "reasoning": "The provided visual cues are explicitly rated as neutral, audio intensity is low at 0.28 indicating low arousal, and the speech is delivered with flat, unemotional inflection with no distinct emotional tone. All given cues align closely with a neutral emotional state, leading to high confidence in this assessment."
+  },
+  "c031b8022ac1c1697f5ac3183cfc802c": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.64,
+    "confidence": 0.9,
+    "reasoning": "The visual cues are explicitly rated neutral (2), showing no overt emotional facial expressions. The audio intensity is moderate at 0.64 with a slightly elevated pitch, and the speech content is a repeated command without distinct positive or negative emotional inflection. No strong positive, negative, or activated emotional cues are present, confirming the dominant emotion as neutral. Valence is 0.0 as there is no emotional valence shift, and arousal aligns with the measured audio intensity."
+  },
+  "e9e2a0c8c874872ae59687f42c558acc": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.26,
+    "confidence": 0.92,
+    "reasoning": "Visual cues are explicitly marked as neutral, audio intensity is low at 0.26 with no heightened emotional inflection, and the speech content consists of a filming direction (referencing a seedling and requesting close-up shots) without any emotional tone. All provided cues consistently point to a neutral emotional state."
+  },
+  "64b9529fe1a0dc663ce97c8128e915f2": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.0,
+    "confidence": 0.98,
+    "reasoning": "The segment has labeled neutral visual cues, zero audio intensity, and no speech content, with no detectable emotional expressions present, confirming neutral as the dominant emotion."
+  },
+  "38830489bba3280cb9038b0c4d64a685": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.1,
+    "confidence": 0.9,
+    "reasoning": "The visual cues are explicitly marked as neutral, with audio intensity at only 0.07 indicating minimal emotional arousal. While the speech content contains repeated '打呀', the low audio intensity and neutral visual state lead to neutral being the dominant emotion. Valence is approximately 0.0 as there is no distinct positive or negative emotional signal, and arousal is low due to the minimal audio intensity. The high confidence score stems from the direct alignment of the visual cue with neutral emotion and supporting low-arousal audio features."
+  },
+  "87471d808161f4408e66982a2f2e1408": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.42,
+    "confidence": 0.8,
+    "reasoning": "Visual cues are marked as neutral, audio intensity is moderate at 0.42 with slightly elevated pitch of 248.76 Hz. Though the speech contains repeated forceful terms '放倒', the overall visual and moderate audio characteristics do not indicate a strong distinct emotional state beyond neutral, leading to high confidence in neutral as the dominant emotion."
+  },
+  "6535e40bbfa673288d52c9a6c342e5ec": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.0,
+    "confidence": 0.98,
+    "reasoning": "Visual cues are classified as neutral, there is no speech content, and audio features show 0.0 intensity with no elevated emotional vocal characteristics, all of which consistently indicate a dominant neutral emotion with neutral valence and low arousal."
+  },
+  "f3db0329a23891bcfefbf7e94470f551": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.1,
+    "confidence": 0.93,
+    "reasoning": "Visual cues are explicitly marked as neutral, audio intensity is very low (0.06) indicating minimal emotional arousal, and the speech content is a neutral directive to eat without overt positive or negative emotional inflection. There is no distinct positive or negative emotional tone, so valence is near 0, and low arousal aligns with the low audio intensity."
+  },
+  "1168b57007ff91e306fdc12b8477b3ba": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.31,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are explicitly labeled neutral, audio intensity is low at 0.31 indicating minimal arousal, the speech content is a repetitive, straightforward statement about giving food without discernible emotional inflection, so the dominant emotion is neutral. Valence is approximately 0 as there is no positive or negative emotional tone, and arousal aligns with the low audio intensity."
+  },
+  "e00d3aa280ad7c8aafc845c37cfcf36d": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.02,
+    "confidence": 0.94,
+    "reasoning": "Visual cues are rated neutral, audio intensity is very low at 0.02 indicating minimal arousal, and the repeated speech '吃面子' is delivered without distinct emotional inflection. No positive or negative emotional signals are present, confirming neutral as the dominant emotion. Valence is approximately 0.0 as there is no emotional valence, and arousal aligns with the low audio intensity."
+  },
+  "1c47615286a3fd974dfad3e32e1ab9c4": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.2,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are labeled neutral, audio intensity is low (0.19) indicating calm, unheightened speech, pitch falls within normal conversational range, and the speech content is a gentle practical urging to eat before the food cools with no overt positive or negative emotional framing, confirming neutral as the dominant emotion."
+  },
+  "227add1d8543cb5829debe9345630086": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.45,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are labeled neutral, audio intensity is moderate (0.45) with no extreme pitch deviations, and the speech content is a calm, low-intensity utterance lacking overt positive or negative emotional charge, confirming the dominant emotion as neutral."
+  },
+  "7eb6b254c6b79d75120f084186c21798": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.58,
+    "confidence": 0.9,
+    "reasoning": "Visual cues are explicitly marked as neutral, the speech content '吃不读识' is garbled and lacks clear emotional meaning, audio intensity is moderate (0.60) and pitch is slightly elevated but not sufficient to indicate strong emotional states, so the dominant emotion is neutral. Valence is 0.0 as there is no positive or negative emotional valence, and arousal aligns with the moderate audio intensity."
+  },
+  "36b04f3e75c3afb81a04924fe723e34c": {
+    "emotion": "neutral",
+    "valence": 0.0,
+    "arousal": 0.35,
+    "confidence": 0.9,
+    "reasoning": "The provided visual cues are categorized as neutral, audio intensity is 0.35 indicating low emotional energy, pitch is moderately elevated but not indicative of strong emotional expression, and the garbled, nonsensical speech content has no discernible positive or negative emotional tone. All cues confirm neutral as the dominant emotion, with valence at 0.0 due to no positive/negative emotional valence, and arousal aligned with the measured audio intensity."
+  }
+}

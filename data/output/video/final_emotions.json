@@ -1,0 +1,382 @@
+[
+  {
+    "timestamp": 0.0,
+    "valence": 0.7,
+    "arousal": 0.74,
+    "primary_emotion": "joy",
+    "text": "大嫂",
+    "details": {
+      "reasoning": "The speech content is a friendly welcome greeting \"好久不见 欢迎光临\", audio intensity is 0.74 showing moderate engagement, and while visual cues are neutral, the positive speech content indicates the dominant emotion is joy.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.9505747556686401
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 1.0,
+    "valence": 0.7,
+    "arousal": 0.74,
+    "primary_emotion": "joy",
+    "text": "好久不见 欢迎光临",
+    "details": {
+      "reasoning": "The speech content is a friendly welcome greeting \"好久不见 欢迎光临\", audio intensity is 0.74 showing moderate engagement, and while visual cues are neutral, the positive speech content indicates the dominant emotion is joy.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.5206326378497332
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 2.0,
+    "valence": 0.0,
+    "arousal": 0.7,
+    "primary_emotion": "neutral",
+    "text": "好久不见 欢迎光临",
+    "details": {
+      "reasoning": "Visual cues are neutral. Audio has moderate intensity (0.73) and average pitch (143.96 Hz) with no overt emotional tone. The speech consists of polite greetings and a mild observational comment with no detectable strong emotional expression across all modalities, so the dominant emotion is neutral.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.9105535353900982
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 3.0,
+    "valence": 0.0,
+    "arousal": 0.7,
+    "primary_emotion": "neutral",
+    "text": "交接得够快的呀",
+    "details": {
+      "reasoning": "Visual cues are neutral. Audio has moderate intensity (0.73) and average pitch (143.96 Hz) with no overt emotional tone. The speech consists of polite greetings and a mild observational comment with no detectable strong emotional expression across all modalities, so the dominant emotion is neutral.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.5406585744778719
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 4.0,
+    "valence": 0.0,
+    "arousal": 0.4,
+    "primary_emotion": "neutral",
+    "text": "交接得够快的呀",
+    "details": {
+      "reasoning": "Visual cues are rated neutral, audio intensity is moderate (0.59) with average pitch (122.92 Hz), and the speech content is a casual repeated comment about handover speed without distinct emotional inflection, so the dominant emotion is neutral.",
+      "confidence": 0.8,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.7177544454711451
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 5.0,
+    "valence": 0.0,
+    "arousal": 0.4,
+    "primary_emotion": "neutral",
+    "text": "交接得够快的呀",
+    "details": {
+      "reasoning": "Visual cues are rated neutral, audio intensity is moderate (0.59) with average pitch (122.92 Hz), and the speech content is a casual repeated comment about handover speed without distinct emotional inflection, so the dominant emotion is neutral.",
+      "confidence": 0.8,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.4637759544801223
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 6.0,
+    "valence": 0.0,
+    "arousal": 0.1,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are classified as neutral, audio intensity is low at 0.11 with a normal pitch of 101.15, and no speech content is present, resulting in no distinct emotional expression across all modalities.",
+      "confidence": 0.97,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.06830332360176739
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 7.0,
+    "valence": 0.0,
+    "arousal": 0.1,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are classified as neutral, audio intensity is low at 0.11 with a normal pitch of 101.15, and no speech content is present, resulting in no distinct emotional expression across all modalities.",
+      "confidence": 0.97,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.15017854205171485
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 8.0,
+    "valence": -0.45,
+    "arousal": 0.4,
+    "primary_emotion": "anger",
+    "text": "在哪儿动了手",
+    "details": {
+      "reasoning": "The speech content consists of repeated confrontational Chinese lines translating to 'Where did you hit/fight?', conveying an accusatory, angry tone. Audio intensity is 0.37 indicating moderate emotional arousal, with slightly elevated pitch. Though visual cues were marked neutral, the speech and audio data clearly indicate anger as the dominant emotion.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.33580752630845756
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 9.0,
+    "valence": -0.45,
+    "arousal": 0.4,
+    "primary_emotion": "anger",
+    "text": "在哪儿动了手",
+    "details": {
+      "reasoning": "The speech content consists of repeated confrontational Chinese lines translating to 'Where did you hit/fight?', conveying an accusatory, angry tone. Audio intensity is 0.37 indicating moderate emotional arousal, with slightly elevated pitch. Though visual cues were marked neutral, the speech and audio data clearly indicate anger as the dominant emotion.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.4060197320688252
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 10.0,
+    "valence": 0.0,
+    "arousal": 0.14,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are neutral, audio intensity is low at 0.14 with average pitch 96.05, and the speech content is a calm reassuring statement with no overt emotional expression, leading to dominant neutral emotion.",
+      "confidence": 0.95,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.06009431699140687
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 11.0,
+    "valence": 0.0,
+    "arousal": 0.14,
+    "primary_emotion": "neutral",
+    "text": "大嫂 你放心",
+    "details": {
+      "reasoning": "Visual cues are neutral, audio intensity is low at 0.14 with average pitch 96.05, and the speech content is a calm reassuring statement with no overt emotional expression, leading to dominant neutral emotion.",
+      "confidence": 0.95,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.21788391643797664
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 12.0,
+    "valence": 0.1,
+    "arousal": 0.5,
+    "primary_emotion": "neutral",
+    "text": "大嫂 你放心 这个事呢 我一定会给你一个完美的",
+    "details": {
+      "reasoning": "Visual cues are rated neutral, audio intensity is moderate (0.50) with average pitch 101.98, and the speech content is a calm, reassuring statement without overt emotional expression across all modalities, resulting in a dominant neutral emotion. Valence is slightly positive due to the reassuring, positive framing of the speech, while arousal is 0.5 from the moderate audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.45975763477177745
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 13.0,
+    "valence": 0.1,
+    "arousal": 0.5,
+    "primary_emotion": "neutral",
+    "text": "我一定会给你一个完美的",
+    "details": {
+      "reasoning": "Visual cues are rated neutral, audio intensity is moderate (0.50) with average pitch 101.98, and the speech content is a calm, reassuring statement without overt emotional expression across all modalities, resulting in a dominant neutral emotion. Valence is slightly positive due to the reassuring, positive framing of the speech, while arousal is 0.5 from the moderate audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.5380719065378272
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 14.0,
+    "valence": -0.2,
+    "arousal": 0.6,
+    "primary_emotion": "anger",
+    "text": "我问你呢",
+    "details": {
+      "reasoning": "Visual cues are marked as neutral, but audio intensity (0.64) indicates moderate arousal and elevated pitch (149.89) suggests heightened emotion. The speech content includes a preliminary positive statement followed by repeated, demanding questioning (\"我问你呢\" / \"I'm asking you\"), which conveys irritation and frustration consistent with anger. Valence is slightly negative due to the frustrated tone, arousal aligns with the measured audio intensity, and confidence is high as audio and speech cues clearly show emotional arousal beyond neutral levels.",
+      "confidence": 0.85,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.8810148000244944
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 15.0,
+    "valence": -0.2,
+    "arousal": 0.6,
+    "primary_emotion": "anger",
+    "text": "我问你呢",
+    "details": {
+      "reasoning": "Visual cues are marked as neutral, but audio intensity (0.64) indicates moderate arousal and elevated pitch (149.89) suggests heightened emotion. The speech content includes a preliminary positive statement followed by repeated, demanding questioning (\"我问你呢\" / \"I'm asking you\"), which conveys irritation and frustration consistent with anger. Valence is slightly negative due to the frustrated tone, arousal aligns with the measured audio intensity, and confidence is high as audio and speech cues clearly show emotional arousal beyond neutral levels.",
+      "confidence": 0.85,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.3937075293292557
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 16.0,
+    "valence": -0.4,
+    "arousal": 0.43,
+    "primary_emotion": "anger",
+    "text": "在哪儿动了手",
+    "details": {
+      "reasoning": "The speech contains repeated confrontational Chinese questions asking where a fight or strike occurred, paired with moderate audio intensity, indicating anger. Though visual cues are noted as neutral, the vocal and linguistic content conveys anger as the dominant emotion.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.43061198859313593
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 17.0,
+    "valence": -0.4,
+    "arousal": 0.43,
+    "primary_emotion": "anger",
+    "text": "在哪儿动了手",
+    "details": {
+      "reasoning": "The speech contains repeated confrontational Chinese questions asking where a fight or strike occurred, paired with moderate audio intensity, indicating anger. Though visual cues are noted as neutral, the vocal and linguistic content conveys anger as the dominant emotion.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.4296918866169326
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 18.0,
+    "valence": 0.0,
+    "arousal": 0.0,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are neutral, audio intensity is 0.00 with no detected speech content, so there is genuinely low emotional intensity across all modalities confirming neutral emotion.",
+      "confidence": 0.95,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.0
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  }
+]

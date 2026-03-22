@@ -1,0 +1,322 @@
+[
+  {
+    "timestamp": 0.0,
+    "valence": 0.0,
+    "arousal": 0.31,
+    "primary_emotion": "neutral",
+    "text": "小婷吃 都给她们吃",
+    "details": {
+      "reasoning": "Visual cues are explicitly labeled neutral, audio intensity is low at 0.31 indicating minimal arousal, the speech content is a repetitive, straightforward statement about giving food without discernible emotional inflection, so the dominant emotion is neutral. Valence is approximately 0 as there is no positive or negative emotional tone, and arousal aligns with the low audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.2733323872089386
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 1.0,
+    "valence": 0.0,
+    "arousal": 0.31,
+    "primary_emotion": "neutral",
+    "text": "小婷吃 都给她们吃",
+    "details": {
+      "reasoning": "Visual cues are explicitly labeled neutral, audio intensity is low at 0.31 indicating minimal arousal, the speech content is a repetitive, straightforward statement about giving food without discernible emotional inflection, so the dominant emotion is neutral. Valence is approximately 0 as there is no positive or negative emotional tone, and arousal aligns with the low audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.3482111937909256
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 2.0,
+    "valence": 0.0,
+    "arousal": 0.1,
+    "primary_emotion": "neutral",
+    "text": "小婷吃 都给她们吃 快吃",
+    "details": {
+      "reasoning": "Visual cues are explicitly marked as neutral, audio intensity is very low (0.06) indicating minimal emotional arousal, and the speech content is a neutral directive to eat without overt positive or negative emotional inflection. There is no distinct positive or negative emotional tone, so valence is near 0, and low arousal aligns with the low audio intensity.",
+      "confidence": 0.93,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.058733757853535726
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 3.0,
+    "valence": 0.0,
+    "arousal": 0.1,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are explicitly marked as neutral, audio intensity is very low (0.06) indicating minimal emotional arousal, and the speech content is a neutral directive to eat without overt positive or negative emotional inflection. There is no distinct positive or negative emotional tone, so valence is near 0, and low arousal aligns with the low audio intensity.",
+      "confidence": 0.93,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.07114219219169018
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 4.0,
+    "valence": 0.0,
+    "arousal": 0.0,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are classified as neutral, there is no speech content, and audio features show 0.0 intensity with no elevated emotional vocal characteristics, all of which consistently indicate a dominant neutral emotion with neutral valence and low arousal.",
+      "confidence": 0.98,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.00020708831513008622
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 5.0,
+    "valence": 0.0,
+    "arousal": 0.0,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are classified as neutral, there is no speech content, and audio features show 0.0 intensity with no elevated emotional vocal characteristics, all of which consistently indicate a dominant neutral emotion with neutral valence and low arousal.",
+      "confidence": 0.98,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.0012023828406988214
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 6.0,
+    "valence": 0.0,
+    "arousal": 0.02,
+    "primary_emotion": "neutral",
+    "text": "吃面子",
+    "details": {
+      "reasoning": "Visual cues are rated neutral, audio intensity is very low at 0.02 indicating minimal arousal, and the repeated speech '吃面子' is delivered without distinct emotional inflection. No positive or negative emotional signals are present, confirming neutral as the dominant emotion. Valence is approximately 0.0 as there is no emotional valence, and arousal aligns with the low audio intensity.",
+      "confidence": 0.94,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.012681332915938082
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 7.0,
+    "valence": 0.0,
+    "arousal": 0.02,
+    "primary_emotion": "neutral",
+    "text": "吃面子",
+    "details": {
+      "reasoning": "Visual cues are rated neutral, audio intensity is very low at 0.02 indicating minimal arousal, and the repeated speech '吃面子' is delivered without distinct emotional inflection. No positive or negative emotional signals are present, confirming neutral as the dominant emotion. Valence is approximately 0.0 as there is no emotional valence, and arousal aligns with the low audio intensity.",
+      "confidence": 0.94,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.03350752453899922
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 8.0,
+    "valence": 0.0,
+    "arousal": 0.2,
+    "primary_emotion": "neutral",
+    "text": "快点吃",
+    "details": {
+      "reasoning": "Visual cues are labeled neutral, audio intensity is low (0.19) indicating calm, unheightened speech, pitch falls within normal conversational range, and the speech content is a gentle practical urging to eat before the food cools with no overt positive or negative emotional framing, confirming neutral as the dominant emotion.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.10396385674319615
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 9.0,
+    "valence": 0.0,
+    "arousal": 0.2,
+    "primary_emotion": "neutral",
+    "text": "快点吃 别凉了",
+    "details": {
+      "reasoning": "Visual cues are labeled neutral, audio intensity is low (0.19) indicating calm, unheightened speech, pitch falls within normal conversational range, and the speech content is a gentle practical urging to eat before the food cools with no overt positive or negative emotional framing, confirming neutral as the dominant emotion.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.26642963381672624
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 10.0,
+    "valence": 0.0,
+    "arousal": 0.45,
+    "primary_emotion": "neutral",
+    "text": "别凉了 丑娘",
+    "details": {
+      "reasoning": "Visual cues are labeled neutral, audio intensity is moderate (0.45) with no extreme pitch deviations, and the speech content is a calm, low-intensity utterance lacking overt positive or negative emotional charge, confirming the dominant emotion as neutral.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.5571153254741824
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 11.0,
+    "valence": 0.0,
+    "arousal": 0.45,
+    "primary_emotion": "neutral",
+    "text": "",
+    "details": {
+      "reasoning": "Visual cues are labeled neutral, audio intensity is moderate (0.45) with no extreme pitch deviations, and the speech content is a calm, low-intensity utterance lacking overt positive or negative emotional charge, confirming the dominant emotion as neutral.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.3408371758396794
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 12.0,
+    "valence": 0.0,
+    "arousal": 0.35,
+    "primary_emotion": "neutral",
+    "text": "你 你不想意见你",
+    "details": {
+      "reasoning": "The provided visual cues are categorized as neutral, audio intensity is 0.35 indicating low emotional energy, pitch is moderately elevated but not indicative of strong emotional expression, and the garbled, nonsensical speech content has no discernible positive or negative emotional tone. All cues confirm neutral as the dominant emotion, with valence at 0.0 due to no positive/negative emotional valence, and arousal aligned with the measured audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.14959286003114616
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 13.0,
+    "valence": 0.0,
+    "arousal": 0.35,
+    "primary_emotion": "neutral",
+    "text": "你不想意见你 吃不读识",
+    "details": {
+      "reasoning": "The provided visual cues are categorized as neutral, audio intensity is 0.35 indicating low emotional energy, pitch is moderately elevated but not indicative of strong emotional expression, and the garbled, nonsensical speech content has no discernible positive or negative emotional tone. All cues confirm neutral as the dominant emotion, with valence at 0.0 due to no positive/negative emotional valence, and arousal aligned with the measured audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.5556579127288445
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 14.0,
+    "valence": 0.0,
+    "arousal": 0.58,
+    "primary_emotion": "neutral",
+    "text": "吃不读识",
+    "details": {
+      "reasoning": "Visual cues are explicitly marked as neutral, the speech content '吃不读识' is garbled and lacks clear emotional meaning, audio intensity is moderate (0.60) and pitch is slightly elevated but not sufficient to indicate strong emotional states, so the dominant emotion is neutral. Valence is 0.0 as there is no positive or negative emotional valence, and arousal aligns with the moderate audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.9243620356734499
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "timestamp": 15.0,
+    "valence": 0.0,
+    "arousal": 0.58,
+    "primary_emotion": "neutral",
+    "text": "吃不读识",
+    "details": {
+      "reasoning": "Visual cues are explicitly marked as neutral, the speech content '吃不读识' is garbled and lacks clear emotional meaning, audio intensity is moderate (0.60) and pitch is slightly elevated but not sufficient to indicate strong emotional states, so the dominant emotion is neutral. Valence is 0.0 as there is no positive or negative emotional valence, and arousal aligns with the moderate audio intensity.",
+      "confidence": 0.9,
+      "source": "doubao-llm",
+      "visual_emotion": "neutral",
+      "visual_confidence": 1.0,
+      "audio_intensity": 0.28163811564445496
+    },
+    "fusion_weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  }
+]

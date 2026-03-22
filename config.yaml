@@ -1,0 +1,73 @@
+logging:
+  level: INFO
+
+system:
+  device: auto
+  num_workers: 0
+  seed: 42
+
+# Environment Variables (recommended for sensitive data):
+#   DOUBAO_API_KEY: Your API key
+#   DOUBAO_API_BASE: Custom API endpoint (optional)
+#   DOUBAO_MODEL_NAME: Model name (optional)
+
+visual:
+  model:
+    weights_path: null
+    allow_dummy: true
+    load_retries: 3
+  processing:
+    sample_fps: 15
+    batch_size: 32
+    softmax_temperature: 1.0
+
+audio:
+  processing:
+    sample_rate: 16000
+    chunk_sec: 1.0
+    overlap_ms: 50
+  wav2vec2:
+    enabled: false
+    model_name: facebook/wav2vec2-base-960h
+    batch_size: 1
+
+text:
+  source:
+    srt_path: null
+    use_whisper: true
+    whisper_model: tiny
+  bert:
+    model_name: bert-base-uncased
+    classifier_weights_path: null
+    allow_lexicon_fallback: true
+    max_length: 128
+
+fusion:
+  base_weights: [0.4, 0.3, 0.3]
+  strong_text_boost: 0.2
+  high_energy_boost: 0.15
+  occlusion_penalty: 0.25
+  high_energy_threshold: 0.75
+  llm:
+    enabled: true
+    provider: "doubao"
+    api_base: "https://www.dmxapi.cn/v1"
+    # api_key: "your-api-key-here"  # Set via DOUBAO_API_KEY environment variable instead
+    model_name: "doubao-seed-2-0-pro-260215"
+    # Context window in seconds. Smaller = finer granularity but higher API cost.
+    # Use 1 for maximum detail, 2 for balanced cost/quality, >=3 for faster/cheaper runs.
+    context_window_sec: 2
+    concurrency: 4
+    cache_file: "data/cache/llm_cache.json"
+
+# Tips for better emotion recognition:
+# - Visual emotion: configure visual.model.weights_path with a real facial expression model
+#   (e.g., ResNet/IR152 trained on AffectNet/FER). Without real weights, visual cue
+#   defaults to "neutral" and the LLM relies more on audio + text.
+# - Text emotion: ensure srt_path points to accurate subtitles, or enable whisper for auto-transcription.
+# - Audio emotion: check that the audio processor is extracting pitch/intensity features correctly.
+
+output:
+  directory: data/output
+  formats: [json, parquet, pickle]
+  prefix: multimodal
